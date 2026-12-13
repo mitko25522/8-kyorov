@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Demo pages carry meta robots noindex; allow crawlers to read that directive.
